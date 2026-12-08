@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Global Prosperity Cooperation | Where we meet, opportunity flows</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700&display=swap" rel="stylesheet">
 <meta name="description" content="Global Prosperity Cooperation brings Charlotte’s immigrant families and local partners together so families can share their cultures, help shape their city, and build lasting economic security.">
 <meta property="og:title" content="Global Prosperity Cooperation">
 <meta property="og:description" content="Where we meet, opportunity flows. A Charlotte nonprofit connecting immigrant families, their cultures and their city.">
 <meta property="og:image" content="https://www.gpco-op.org/01-sudanese-celebration-anthem.jpg">
-<link rel="icon" href="gpc-globe.png">
+<link rel="icon" href="gpc-icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
@@ -46,9 +47,12 @@ html{scroll-padding-top:84px;scroll-behavior:smooth}
 header{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.96),rgba(13,30,36,.96));backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:46px;height:auto}
-.brand b{display:block;font:700 1rem Lexend,sans-serif;color:var(--head);letter-spacing:.02em;line-height:1.15}
-.brand span{display:block;font:600 .72rem Lexend,sans-serif;color:#b86f05;letter-spacing:.16em}
+.brand img{width:54px;height:54px;display:block}
+
+.brand b{display:block;font:700 1.08rem "League Spartan",Lexend,sans-serif;color:light-dark(#1A485E,#FFFFFF);letter-spacing:.01em;line-height:1.1}
+.brand span{display:block;font:500 .72rem "League Spartan",Lexend,sans-serif;color:light-dark(#8F7019,#D9B44A);letter-spacing:.17em;margin-top:3px}
+@media(max-width:520px){.brand{gap:8px}.brand img{width:40px;height:40px}.brand b{font-size:.84rem;white-space:nowrap}.brand span{display:none}}
+@media(max-width:370px){.brand b{font-size:.72rem}.brand img{width:34px;height:34px}}
 .links{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 .links a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
 .links a:hover{color:var(--deep)}
@@ -57,7 +61,7 @@ header{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.
 </style>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><img src="gpc-globe.png" alt="" width="46" height="49"><div><b>GLOBAL PROSPERITY COOPERATION</b><span>WHERE WE MEET, OPPORTUNITY FLOWS.</span></div></a>
+    <a class="brand" href="#top"><img src="gpc-mark.svg" alt="" width="54" height="54"><div><b>GLOBAL PROSPERITY COOPERATION</b><span>WHERE WE MEET, OPPORTUNITY FLOWS</span></div></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
     <nav class="links" id="links" aria-label="Main">
       <a href="#about">About</a><a href="#mission">Mission</a><a href="#work">Our Work</a><a href="#stories">Stories</a><a href="#gallery">Gallery</a><a href="#team">Founders</a>
@@ -347,7 +351,7 @@ header{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.
 .inv .contact a{color:#fff}
 footer{background:#0f2a33;color:#cfe2df;padding:28px 0;font-size:.95rem}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer b{color:var(--orange);font-family:Lexend,sans-serif}
+footer b{color:#D9B44A;font-family:Lexend,sans-serif}
 </style>
 <section class="band inv" id="involved" aria-labelledby="in-h">
   <div class="wrap">
